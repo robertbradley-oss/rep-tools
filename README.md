@@ -39,7 +39,7 @@ The projects are presented as a family, but they are not a monorepo and do not i
 
 ## Repository Scope
 
-This repository contains the catalog only—no duplicated application source, shared backlog, or archived planning material. Product-specific development belongs in the individual repositories linked above.
+This repository contains the catalog only. It does not duplicate application source, shared backlogs, or archived planning material. Product-specific development belongs in the individual repositories linked above.
 
 ## License
 
