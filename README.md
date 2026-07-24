@@ -1,20 +1,18 @@
 # Rep Tools
 
-Focused customer-support workflow tools for review collection, reporting, ticket operations, and evidence review.
+Catalog of five focused customer-support tools for review collection, reporting, ticket operations, and evidence review. Each app has its own repository, deployment, and development history.
 
-Rep Tools is the catalog for Robert Bradley's Rep projects. Each application remains independently maintained in its own repository, with its own deployment and development history.
+## Tools
 
-## The Toolset
-
-| Tool | Purpose | Status | Links |
+| Tool | Purpose | Status | Demo |
 | --- | --- | --- | --- |
-| **RepSuite** | A polished launcher and front door for the Rep ecosystem. | MVP launcher | [Repository](https://github.com/robertbradley-oss/RepSuite) · [Live demo](https://repsuite.vercel.app) |
-| **RepStack** | Collects review cards and tracks pay periods, promises, missing information, and bonus estimates. | Active internal tool | [Repository](https://github.com/robertbradley-oss/RepStack) · [Live demo](https://rep-stack-gilt.vercel.app) |
-| **RepReport** | Turns collected review notes into consistent, report-ready output. | Active internal tool | [Repository](https://github.com/robertbradley-oss/RepReport) · [Live demo](https://repreport-beige.vercel.app) |
-| **RepOS** | Explores cleaner ticket workflows, customer context, routing, and support-team visibility. | Active prototype | [Repository](https://github.com/robertbradley-oss/RepOS) · [Live demo](https://repos-robbybradley-oss-projects.vercel.app) |
-| **RepGuard** | Organizes support cases, uploaded evidence, and review signals for careful manual review. | Active prototype | [Repository](https://github.com/robertbradley-oss/RepGuard) · [Live demo](https://claimguard-taupe.vercel.app) |
+| [RepSuite](https://github.com/robertbradley-oss/RepSuite) | Launcher and front door for the Rep tools. | MVP launcher | [Open](https://repsuite.vercel.app) |
+| [RepStack](https://github.com/robertbradley-oss/RepStack) | Collects review cards and tracks pay periods, promises, missing information, and bonus estimates. | Active internal tool | [Open](https://rep-stack-gilt.vercel.app) |
+| [RepReport](https://github.com/robertbradley-oss/RepReport) | Turns collected review notes into consistent, report-ready output. | Active internal tool | [Open](https://repreport-beige.vercel.app) |
+| [RepOS](https://github.com/robertbradley-oss/RepOS) | Explores cleaner ticket workflows, customer context, routing, and support-team visibility. | Active prototype | [Open](https://repos-robbybradley-oss-projects.vercel.app) |
+| [RepGuard](https://github.com/robertbradley-oss/RepGuard) | Organizes support cases, uploaded evidence, and review signals for careful manual review. | Active prototype | [Open](https://claimguard-taupe.vercel.app) |
 
-## How They Fit
+## How they fit
 
 ```mermaid
 flowchart LR
@@ -25,21 +23,7 @@ flowchart LR
     Stack -->|"review-ready data"| Report
 ```
 
-RepSuite is the shared front door. RepStack and RepReport form a practical collection-to-reporting workflow. RepOS and RepGuard explore adjacent support operations and evidence-review needs.
-
-The projects are presented as a family, but they are not a monorepo and do not imply automatic integrations between applications.
-
-## Shared Principles
-
-- Start with a real support workflow.
-- Keep each tool focused and understandable.
-- Make prototype status and limitations visible.
-- Support human judgment instead of hiding it.
-- Maintain each application independently.
-
-## Repository Scope
-
-This repository contains the catalog only. It does not duplicate application source, shared backlogs, or archived planning material. Product-specific development belongs in the individual repositories linked above.
+RepSuite is the shared front door. RepStack and RepReport cover collection through report preparation. RepOS and RepGuard cover ticket operations and evidence review. Each app is maintained in its own repository; the diagram does not imply automatic integrations.
 
 ## License
 
