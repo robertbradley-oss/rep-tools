@@ -7,7 +7,7 @@ Five customer-support tools for review collection, reporting, ticket operations,
 | Tool | Purpose | Status | Demo |
 | --- | --- | --- | --- |
 | [RepSuite](https://github.com/robertbradley-oss/RepSuite) | Opens the Rep apps. | MVP launcher | [Open](https://repsuite.vercel.app) |
-| [RepStack](https://github.com/robertbradley-oss/RepStack) | Collects review cards and tracks pay periods, promises, missing information, and bonus estimates. | Active internal tool | [Open](https://rep-stack-gilt.vercel.app) |
+| [RepStack](https://repstack.reviews) | Collects review cards and tracks pay periods, promises, missing information, and bonus estimates. | Active internal tool | [Open](https://repstack.reviews) |
 | [RepReport](https://github.com/robertbradley-oss/RepReport) | Turns collected review notes into consistent, report-ready output. | Active internal tool | [Open](https://repreport-beige.vercel.app) |
 | [RepOS](https://github.com/robertbradley-oss/RepOS) | Manages tickets, customer context, queues, and assignments. | Active prototype | [Open](https://repos-robbybradley-oss-projects.vercel.app) |
 | [RepGuard](https://github.com/robertbradley-oss/RepGuard) | Organizes support cases, uploaded evidence, and review signals for careful manual review. | Active prototype | [Open](https://claimguard-taupe.vercel.app) |
