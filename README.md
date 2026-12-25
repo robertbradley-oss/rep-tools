@@ -1,29 +1,15 @@
-# Rep Tools
+# Rep Tools archive
 
-Five customer-support tools for review collection, reporting, ticket operations, and evidence review. Each app has its own repository, deployment, and development history.
+[RepStack](https://repstack.reviews) is the active project for review collection, follow-ups, reporting, and pay-period tracking.
 
-## Tools
+This catalog preserves the earlier standalone projects for reference.
 
-| Tool | Purpose | Status | Demo |
-| --- | --- | --- | --- |
-| [RepSuite](https://github.com/robertbradley-oss/RepSuite) | Opens the Rep apps. | MVP launcher | [Open](https://repsuite.vercel.app) |
-| [RepStack](https://repstack.reviews) | Collects review cards and tracks pay periods, promises, missing information, and bonus estimates. | Active internal tool | [Open](https://repstack.reviews) |
-| [RepReport](https://github.com/robertbradley-oss/RepReport) | Turns collected review notes into consistent, report-ready output. | Active internal tool | [Open](https://repreport-beige.vercel.app) |
-| [RepOS](https://github.com/robertbradley-oss/RepOS) | Manages tickets, customer context, queues, and assignments. | Active prototype | [Open](https://repos-robbybradley-oss-projects.vercel.app) |
-| [RepGuard](https://github.com/robertbradley-oss/RepGuard) | Organizes support cases, uploaded evidence, and review signals for careful manual review. | Active prototype | [Open](https://claimguard-taupe.vercel.app) |
-
-## How they fit
-
-```mermaid
-flowchart LR
-    Suite["RepSuite<br/>Launcher"] -. opens .-> Stack["RepStack<br/>Review collection"]
-    Suite -. opens .-> Report["RepReport<br/>Report preparation"]
-    Suite -. opens .-> OS["RepOS<br/>Ticket operations"]
-    Suite -. opens .-> Guard["RepGuard<br/>Evidence review"]
-    Stack -->|"review-ready data"| Report
-```
-
-RepSuite opens the apps. RepStack and RepReport cover collection through report preparation. RepOS and RepGuard cover ticket operations and evidence review. Each app is maintained in its own repository; the diagram does not imply automatic integrations.
+| Project | What it covered |
+| --- | --- |
+| [RepReport](https://github.com/robertbradley-oss/RepReport) | Review notes, KPI summaries, and spreadsheet exports |
+| [RepGuard](https://github.com/robertbradley-oss/RepGuard) | Case evidence and manual review |
+| [RepOS](https://github.com/robertbradley-oss/RepOS) | Ticket queues, customer context, and assignments |
+| [RepSuite](https://github.com/robertbradley-oss/RepSuite) | A launcher for the original apps |
 
 ## License
 
